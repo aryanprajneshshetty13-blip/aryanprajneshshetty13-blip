@@ -8,4 +8,4 @@ I'm a developer preparing for my B.Sc. (CSO), with a heavy focus on backend engi
 * 🌍 **Languages:** Studying German to prepare for future international tech opportunities.
 
 ### 🎮 Outside of coding
-When I'm not debugging Python or studying, I'm usually figuring out boss fight patterns in high-difficulty games like *Elden Ring* and *Sekiro*. (Because if coding doesn't punish me enough, Hidetaka Miyazaki will).
+When I'm not debugging Python or studying, I'm usually figuring out boss fight patterns in high-difficulty games like *Elden Ring* and *Sekiro*.
